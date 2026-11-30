@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ISLANDS WASH – Lavage et detailing auto à domicile en Guadeloupe</title>
 <meta name="description" content="Nettoyage et detailing de votre voiture à domicile ou au bureau, partout en Guadeloupe. Particuliers et professionnels. Réservation en ligne, acompte de 40 %, le reste sur place.">
-<meta name="theme-color" content="#0B2B3B">
+<meta name="theme-color" content="#102B48">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="assets/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,8 +13,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400;12..96,75..100,600;12..96,75..100,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F6F9F9; --surface:#FFFFFF; --ink:#0B2B3B; --muted:#55707C; --faint:#8AA2AB;
-  --lacquer:#0B2B3B; --lacquer-2:#061C27; --lagoon:#0A7C7C; --lagoon-d:#075E5E; --sun:#FFC83D;
+  --paper:#F6F9F9; --surface:#FFFFFF; --ink:#102B48; --muted:#55707C; --faint:#8AA2AB;
+  --lacquer:#102B48; --lacquer-2:#0A1D33; --lagoon:#102B48; --lagoon-d:#0A1D33; --sun:#FFC83D;
   --rule:#D6E4E5; --rule-soft:#E7EFF0; --on-dark:#EAF4F4; --on-dark-2:#9FBAC1;
   --display:"Bricolage Grotesque",Figtree,system-ui,sans-serif; --text:Figtree,system-ui,sans-serif;
   color-scheme:light;
@@ -96,14 +96,14 @@ section{padding:96px 0 0}
 /* carte des prestations : une offre = un cadre */
 .menu-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 @media (max-width:760px){.menu-list{grid-template-columns:1fr;gap:14px}}
-.svc{position:relative;display:flex;flex-direction:column;gap:.7rem;padding:26px 26px 22px;background:var(--surface);border:1px solid var(--rule);border-radius:18px;box-shadow:0 1px 2px rgba(11,43,59,.04),0 8px 24px -16px rgba(11,43,59,.18)}
+.svc{position:relative;display:flex;flex-direction:column;gap:.7rem;padding:26px 26px 22px;background:var(--surface);border:1px solid var(--rule);border-radius:18px;box-shadow:0 1px 2px rgba(16,43,72,.04),0 8px 24px -16px rgba(16,43,72,.18)}
 .svc h3{font-size:1.65rem;font-stretch:82%}
 .svc .d{color:var(--muted);font-size:.98rem;flex:1}
 .svc .foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px;margin-top:.3rem;border-top:1px solid var(--rule-soft)}
 .svc .t{color:var(--muted);font-size:.93rem;white-space:nowrap}
 .svc .p{font:800 2rem/1 var(--display);font-stretch:80%;white-space:nowrap;margin-left:auto}
 .svc .p small{font:500 .78rem var(--text);color:var(--faint);margin-left:2px}
-.svc.feat{background:var(--lacquer);color:#fff;border:2px solid var(--lacquer);padding:25px 25px 21px;box-shadow:0 18px 40px -20px rgba(11,43,59,.6)}
+.svc.feat{background:var(--lacquer);color:#fff;border:2px solid var(--lacquer);padding:25px 25px 21px;box-shadow:0 18px 40px -20px rgba(16,43,72,.6)}
 .svc.feat h3,.svc.feat .p{color:#fff}
 .svc.feat .d,.svc.feat .t,.svc.feat .p small{color:var(--on-dark-2)}
 .svc.feat .foot{border-top-color:rgba(234,244,244,.18)}
@@ -172,7 +172,7 @@ section{padding:96px 0 0}
 /* champs */
 label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
 input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:.78rem .85rem;width:100%}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--lagoon);box-shadow:0 0 0 3px rgba(10,124,124,.16)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--lagoon);box-shadow:0 0 0 3px rgba(16,43,72,.16)}
 textarea{min-height:92px;resize:vertical}
 .hint{font-size:.87rem;color:var(--muted);font-weight:400}
 
@@ -196,7 +196,7 @@ textarea{min-height:92px;resize:vertical}
 .opt b{display:block;font-weight:600}
 .opt small{color:var(--muted);font-size:.85rem}
 .opt .pr{font:800 1.2rem var(--display);font-stretch:85%;white-space:nowrap}
-.opt.on{border-color:var(--lagoon);box-shadow:inset 0 0 0 1px var(--lagoon);background:rgba(10,124,124,.04)}
+.opt.on{border-color:var(--lagoon);box-shadow:inset 0 0 0 1px var(--lagoon);background:rgba(16,43,72,.04)}
 .cal{border:1px solid var(--rule);border-radius:14px;padding:14px}
 .cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700;text-transform:capitalize}
 .cal-h button{background:var(--surface);border:1px solid var(--rule);border-radius:9px;width:38px;height:38px;font-size:1.1rem;cursor:pointer;color:var(--ink)}
@@ -229,7 +229,7 @@ textarea{min-height:92px;resize:vertical}
 .done .ok svg{width:30px;height:30px}
 
 /* paiement simulé */
-.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:end center;background:rgba(6,28,39,.55)}
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:end center;background:rgba(10,29,51,.55)}
 @media (min-width:600px){.modal{place-items:center}}
 .sheet{background:var(--surface);width:min(100%,430px);border-radius:20px 20px 0 0;padding:24px 20px calc(22px + env(safe-area-inset-bottom,0px));display:grid;gap:10px}
 @media (min-width:600px){.sheet{border-radius:20px}}
@@ -282,7 +282,7 @@ footer a{color:var(--on-dark)}
   <div class="wrap">
     <a class="logo" href="#" aria-label="ISLANDS WASH, accueil"><img src="assets/logo-1-clair.svg" alt="ISLANDS WASH"></a>
     <nav class="menu" aria-label="Menu principal">
-      <a href="#prestations">Prestations</a><a href="#abonnements">Abonnements</a><a href="#pros">Professionnels</a><a href="#zones">Zones</a><a href="#faq">Questions</a>
+      <a href="#prestations">Prestations</a><a href="#abonnements">Abonnements</a><a href="#zones">Zones</a><a href="#reserver">Réserver</a><a href="#pros">Professionnels</a><a href="#faq">Questions</a>
     </nav>
   </div>
 </header>
@@ -317,42 +317,10 @@ footer a{color:var(--on-dark)}
     </div>
   </section>
 
-  <section>
+  <section id="zones">
     <div class="wrap">
-      <div class="sh"><h2>Comment ça se passe</h2><p>Trois étapes, et vous n’avez pas à bouger de chez vous.</p></div>
-      <ol class="flow">
-        <li><b>Vous choisissez</b><span>La prestation, le type de véhicule et l’adresse.</span></li>
-        <li><b>Vous réservez</b><span>Le jour et l’heure, avec 40 % d’acompte réglé en ligne.</span></li>
-        <li><b>On s’occupe de tout</b><span>On vient avec le matériel. Le reste se règle sur place, en espèces ou par CB.</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="pros">
-    <div class="wrap">
-      <div class="pro">
-        <div class="l">
-          <h2>Entreprises et flottes</h2>
-          <p>On intervient sur votre parking, pour un véhicule ou une flotte entière. Vos équipes gardent leurs véhicules, sans passer par la station.</p>
-          <dl>
-            <div><dt>Sur votre site</dt><dd>Parking, dépôt ou lieu de travail, partout en Guadeloupe.</dd></div>
-            <div><dt>Selon votre rythme</dt><dd>Une fois, chaque semaine ou chaque mois.</dd></div>
-            <div><dt>Devis puis facture</dt><dd>Un devis clair avant de commencer, une facture après chaque passage.</dd></div>
-          </dl>
-          <p class="who">Flottes d’entreprise, utilitaires, concessions et loueurs, taxis et VTC, commerces et artisans.</p>
-        </div>
-        <form class="r" id="proForm">
-          <h3>Demander un devis</h3>
-          <div class="row2"><label>Entreprise<input name="entreprise" required autocomplete="organization"></label><label>Votre nom<input name="nom" required autocomplete="name"></label></div>
-          <div class="row2"><label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label><label>E-mail <span class="hint">(facultatif)</span><input name="email" type="email" autocomplete="email"></label></div>
-          <div class="row2"><label>Nombre de véhicules<input name="nb" type="number" min="1" value="3"></label>
-            <label>Fréquence<select name="freq"><option>Une seule fois</option><option>Chaque semaine</option><option>Toutes les 2 semaines</option><option>Chaque mois</option></select></label></div>
-          <label>Commune<select name="commune" id="proCommune"></select></label>
-          <label>Votre besoin <span class="hint">(facultatif)</span><textarea name="msg" placeholder="Ex. : 5 utilitaires, extérieur chaque lundi matin sur notre parking"></textarea></label>
-          <button class="btn" type="submit">Envoyer ma demande</button>
-          <p class="hint" id="proSent" hidden>Demande envoyée. Nous vous recontactons avec un devis.</p>
-        </form>
-      </div>
+      <div class="sh"><h2>Zones d’intervention</h2><p>Frais de déplacement par intervention. Pour un abonnement, un seul déplacement est facturé par mois.</p></div>
+      <div class="zones" id="zonesBox"></div>
     </div>
   </section>
 
@@ -432,10 +400,42 @@ footer a{color:var(--on-dark)}
     </div>
   </section>
 
-  <section id="zones">
+  <section>
     <div class="wrap">
-      <div class="sh"><h2>Zones d’intervention</h2><p>Frais de déplacement par intervention. Pour un abonnement, un seul déplacement est facturé par mois.</p></div>
-      <div class="zones" id="zonesBox"></div>
+      <div class="sh"><h2>Comment ça se passe</h2><p>Trois étapes, et vous n’avez pas à bouger de chez vous.</p></div>
+      <ol class="flow">
+        <li><b>Vous choisissez</b><span>La prestation, le type de véhicule et l’adresse.</span></li>
+        <li><b>Vous réservez</b><span>Le jour et l’heure, avec 40 % d’acompte réglé en ligne.</span></li>
+        <li><b>On s’occupe de tout</b><span>On vient avec le matériel. Le reste se règle sur place, en espèces ou par CB.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="pros">
+    <div class="wrap">
+      <div class="pro">
+        <div class="l">
+          <h2>Entreprises et flottes</h2>
+          <p>On intervient sur votre parking, pour un véhicule ou une flotte entière. Vos équipes gardent leurs véhicules, sans passer par la station.</p>
+          <dl>
+            <div><dt>Sur votre site</dt><dd>Parking, dépôt ou lieu de travail, partout en Guadeloupe.</dd></div>
+            <div><dt>Selon votre rythme</dt><dd>Une fois, chaque semaine ou chaque mois.</dd></div>
+            <div><dt>Devis puis facture</dt><dd>Un devis clair avant de commencer, une facture après chaque passage.</dd></div>
+          </dl>
+          <p class="who">Flottes d’entreprise, utilitaires, concessions et loueurs, taxis et VTC, commerces et artisans.</p>
+        </div>
+        <form class="r" id="proForm">
+          <h3>Demander un devis</h3>
+          <div class="row2"><label>Entreprise<input name="entreprise" required autocomplete="organization"></label><label>Votre nom<input name="nom" required autocomplete="name"></label></div>
+          <div class="row2"><label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label><label>E-mail <span class="hint">(facultatif)</span><input name="email" type="email" autocomplete="email"></label></div>
+          <div class="row2"><label>Nombre de véhicules<input name="nb" type="number" min="1" value="3"></label>
+            <label>Fréquence<select name="freq"><option>Une seule fois</option><option>Chaque semaine</option><option>Toutes les 2 semaines</option><option>Chaque mois</option></select></label></div>
+          <label>Commune<select name="commune" id="proCommune"></select></label>
+          <label>Votre besoin <span class="hint">(facultatif)</span><textarea name="msg" placeholder="Ex. : 5 utilitaires, extérieur chaque lundi matin sur notre parking"></textarea></label>
+          <button class="btn" type="submit">Envoyer ma demande</button>
+          <p class="hint" id="proSent" hidden>Demande envoyée. Nous vous recontactons avec un devis.</p>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -478,7 +478,7 @@ footer a{color:var(--on-dark)}
     <p style="color:var(--muted)" id="payAmt"></p>
     <button class="pm" type="button" data-pm="apple_pay"><i style="background:#000">Pay</i>Apple Pay</button>
     <button class="pm" type="button" data-pm="google_pay"><i style="background:#1a73e8">G Pay</i>Google Pay</button>
-    <button class="pm" type="button" data-pm="card"><i style="background:#0A7C7C">CB</i>Carte bancaire</button>
+    <button class="pm" type="button" data-pm="card"><i style="background:#102B48">CB</i>Carte bancaire</button>
     <button class="pm" type="button" data-pm="paypal"><i style="background:#003087">PayPal</i>PayPal</button>
     <button class="btn line" type="button" id="payCancel">Annuler</button>
     <p class="hint">Dans la version finale, ce bouton ouvre la page de paiement sécurisée Stripe.</p>
