@@ -159,7 +159,14 @@ export default function HomePage({ lang }: { lang: Lang }) {
                   ))}
                 </ul>
               )}
-              <Link href={r('services', lang)} className="btn-outline mt-7">{t.localCta}</Link>
+              <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <Link href={r('services', lang)} className="btn-outline">{t.localCta}</Link>
+                {lang === 'fr' && (
+                  <Link href={r('auditIa', lang)} className="text-sm font-semibold text-brand-deep hover:underline">
+                    Audit gratuit : votre entreprise est-elle visible par l’IA ? →
+                  </Link>
+                )}
+              </div>
             </Reveal>
           </div>
         </div>

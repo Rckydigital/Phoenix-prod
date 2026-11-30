@@ -3,11 +3,13 @@ import Link from 'next/link'
 import { SERVICES, OPTIONS, AUDIT, LAUNCH_OFFER, SITE, FAQ, INFO } from '@/lib/constants'
 import InfoButton from '@/components/InfoButton'
 import ServiceCard from '@/components/ServiceCard'
+import { GUIDES } from '@/lib/guides'
 
 export const metadata: Metadata = {
   title: 'Services : création de site et visibilité',
   description:
     'Site internet sur mesure (sur devis), Vitrine Pro (390 €), Visibilité Mensuelle (349 €/mois) : les offres de RCKY DIGITAL. Audit offert.',
+  alternates: { canonical: '/services' },
 }
 
 
@@ -103,6 +105,32 @@ export default function ServicesPage() {
             </a>
             .
           </p>
+        </div>
+      </section>
+
+      <section className="bg-sand py-16 md:py-20">
+        <div className="container-site max-w-3xl">
+          <h2 className="section-title">Pour aller plus loin</h2>
+          <p className="mt-4 text-ink-soft">
+            Avant de choisir une offre, vérifiez gratuitement où vous en êtes, ou lisez nos guides pratiques.
+          </p>
+          <ul className="mt-8 space-y-4">
+            <li>
+              <Link href="/audit-ia" className="text-lg font-medium text-brand-deep hover:underline">
+                Audit gratuit : votre entreprise est-elle visible par l’IA ?
+              </Link>
+            </li>
+            {GUIDES.slice(0, 4).map((g) => (
+              <li key={g.slug}>
+                <Link href={`/guides/${g.slug}`} className="text-lg font-medium text-brand-deep hover:underline">
+                  {g.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/guides" className="font-semibold text-ink hover:underline">Tous les guides →</Link>
+            </li>
+          </ul>
         </div>
       </section>
     </>

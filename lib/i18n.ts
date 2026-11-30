@@ -21,6 +21,7 @@ export const ROUTES = {
   work: { fr: '/realisations', en: '/realisations' },
   guides: { fr: '/guides', en: '/guides' },
   auditIa: { fr: '/audit-ia', en: '/audit-ia' },
+  demoCrm: { fr: '/demo/crm', en: '/demo/crm' },
   legal: { fr: '/mentions-legales', en: '/mentions-legales' },
   privacy: { fr: '/politique-confidentialite', en: '/politique-confidentialite' },
 } as const

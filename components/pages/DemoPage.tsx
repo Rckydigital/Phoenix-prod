@@ -3,8 +3,8 @@ import LeadFlowDemo from '@/components/LeadFlowDemo'
 import { r, type Lang } from '@/lib/i18n'
 
 const T = {
-  fr: { kicker: 'Démo interactive', h1: 'Voyez LeadFlow traiter une demande, étape par étape', lead: 'Un prospect remplit le formulaire de votre site : en quelques secondes, la demande est analysée, enregistrée, une réponse est prête et un rendez-vous est proposé.', after: 'Envie de la même chose dans vos outils ?', cta: 'Essai gratuit 14 jours', quote: 'Demander un devis' },
-  en: { kicker: 'Interactive demo', h1: 'Watch LeadFlow handle a request, step by step', lead: 'A prospect fills in your website form: within seconds the request is analysed, logged, a reply is ready and a meeting is offered.', after: 'Want the same inside your tools?', cta: 'Start a 14-day free trial', quote: 'Request a quote' },
+  fr: { kicker: 'Démo interactive', h1: 'Voyez LeadFlow traiter une demande, étape par étape', lead: 'Un prospect remplit le formulaire de votre site : en quelques secondes, la demande est analysée, enregistrée, une réponse est prête et un rendez-vous est proposé.', after: 'Envie de la même chose dans vos outils ?', crm: 'Voir aussi la démo du CRM : pipeline, fiches clients et agence en 3D', cta: 'Essai gratuit 14 jours', quote: 'Demander un devis' },
+  en: { kicker: 'Interactive demo', h1: 'Watch LeadFlow handle a request, step by step', lead: 'A prospect fills in your website form: within seconds the request is analysed, logged, a reply is ready and a meeting is offered.', after: 'Want the same inside your tools?', crm: 'See also the CRM demo: pipeline, client files and a 3D agency (French)', cta: 'Start a 14-day free trial', quote: 'Request a quote' },
 }
 
 export default function DemoPage({ lang }: { lang: Lang }) {
@@ -28,6 +28,7 @@ export default function DemoPage({ lang }: { lang: Lang }) {
               <Link href={r('signup', lang)} className="btn-primary">{t.cta}</Link>
               <Link href={r('quote', lang)} className="btn-outline">{t.quote}</Link>
             </div>
+            <Link href={r('demoCrm', lang)} className="text-sm font-semibold text-brand-deep hover:underline">{t.crm} →</Link>
           </div>
         </div>
       </section>
