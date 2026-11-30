@@ -6,7 +6,7 @@ import ServiceCard from '@/components/ServiceCard'
 import { GUIDES } from '@/lib/guides'
 
 export const metadata: Metadata = {
-  title: 'Services : création de site et visibilité',
+  title: 'Agence digitale en Guadeloupe : services et tarifs',
   description:
     'Site internet sur mesure (sur devis), Vitrine Pro (390 €), Visibilité Mensuelle (349 €/mois) : les offres de RCKY DIGITAL. Audit offert.',
   alternates: { canonical: '/services' },

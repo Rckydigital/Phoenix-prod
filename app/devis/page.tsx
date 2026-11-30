@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import QuotePage from '@/components/pages/QuotePage'
 
 export const metadata: Metadata = {
-  title: 'Demander un devis',
-  description: 'Demandez un devis gratuit à RCKY DIGITAL : création de site internet, automatisation IA (Automation Lab) ou visibilité locale. Réponse sous 48 h.',
+  title: 'Devis site internet Guadeloupe : gratuit sous 48 h',
+  description: 'Devis gratuit pour votre site internet en Guadeloupe : site vitrine, réservation, boutique en ligne ou automatisation IA. Agence locale, réponse sous 48 h.',
   alternates: { canonical: '/devis', languages: { fr: '/devis', en: '/en/quote' } },
 }
 
