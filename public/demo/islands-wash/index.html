@@ -422,14 +422,13 @@ footer a{color:var(--on-dark)}
           <dl>
             <div><dt>Sur votre site</dt><dd>Parking, dépôt ou lieu de travail, partout en Guadeloupe.</dd></div>
             <div><dt>Selon votre rythme</dt><dd>Une fois, chaque semaine ou chaque mois.</dd></div>
-            <div><dt>Devis puis facture</dt><dd>Un devis clair avant de commencer, une facture après chaque passage.</dd></div>
           </dl>
           <p class="who">Flottes d’entreprise, utilitaires, concessions et loueurs, taxis et VTC, commerces et artisans.</p>
         </div>
         <form class="r" id="proForm">
           <h3>Demander un devis</h3>
-          <div class="row2"><label>Entreprise<input name="entreprise" required autocomplete="organization"></label><label>Votre nom<input name="nom" required autocomplete="name"></label></div>
-          <div class="row2"><label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label><label>E-mail <span class="hint">(facultatif)</span><input name="email" type="email" autocomplete="email"></label></div>
+          <div class="row2"><label>Entreprise / Raison sociale<input name="entreprise" required autocomplete="organization"></label><label>SIRET / SIREN<input name="siret" required inputmode="numeric" pattern="[0-9 ]{9,17}" title="9 chiffres (SIREN) ou 14 chiffres (SIRET)" placeholder="9 ou 14 chiffres"></label></div>
+          <div class="row2"><label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label></div>
           <div class="row2"><label>Nombre de véhicules<input name="nb" type="number" min="1" value="3"></label>
             <label>Fréquence<select name="freq"><option>Une seule fois</option><option>Chaque semaine</option><option>Toutes les 2 semaines</option><option>Chaque mois</option></select></label></div>
           <label>Commune<select name="commune" id="proCommune"></select></label>
@@ -616,7 +615,7 @@ footer a{color:var(--on-dark)}
 
   $('proForm').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this),r={id:'PRO-'+Date.now().toString(36).toUpperCase().slice(-5),at:new Date().toISOString(),status:'nouvelle'};
     d.forEach(function(v,k){r[k]=v});IW.addProRequest(r);$('proSent').hidden=false;this.querySelector('button').disabled=true;
-    if(C.whatsapp){window.open('https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent('Demande de devis pro – '+r.entreprise+' ('+r.nom+', '+r.tel+') : '+r.nb+' véhicule(s), '+r.freq+', '+r.commune+'. '+(r.msg||'')),'_blank')}});
+    if(C.whatsapp){window.open('https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent('Demande de devis pro – '+r.entreprise+' (SIRET/SIREN '+r.siret+', '+r.tel+', '+r.email+') : '+r.nb+' véhicule(s), '+r.freq+', '+r.commune+'. '+(r.msg||'')),'_blank')}});
 
   function nextSlot(){if(!$('nextSlot'))return;var n=IW.nextFree(45);$('nextSlot').textContent=n?IW.dayLabel(IW.iso(n.date),{weekday:'short',day:'numeric',month:'short'})+', '+IW.hm(n.start):'Sur demande'}
   nextSlot();summary();
