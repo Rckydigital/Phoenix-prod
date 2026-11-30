@@ -47,9 +47,11 @@ a{color:inherit}
 /* en-tête */
 .top{position:sticky;top:0;z-index:40;background:rgba(246,249,249,.9);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
 .top.scrolled{border-bottom-color:var(--rule)}
+.top{background:rgba(11,22,30,.94)}.top .menu a{color:#DCE6EE}.top .menu a:hover{color:#fff}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
 .logo{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;font:800 1.08rem var(--display);font-stretch:85%;letter-spacing:.04em}
-.logo svg{width:36px;height:36px;border-radius:9px}
+.logo img{height:42px;width:auto;display:block}
+footer .logo img{height:48px}
 .logo .w{color:var(--lagoon)}
 nav.menu{display:flex;gap:1.8rem;font-size:.95rem;font-weight:500}
 nav.menu a{text-decoration:none;color:var(--muted)}
@@ -277,7 +279,7 @@ footer a{color:var(--on-dark)}
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="ISLANDS WASH, accueil"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="lg"><rect width="120" height="120" rx="22"/></clipPath></defs><rect width="120" height="120" rx="22" fill="#0B2B3B"/><g clip-path="url(#lg)"><path d="M-10 100 L130 62 L130 130 L-10 130Z" fill="#0E8C8C"/><path d="M-10 108 L130 70" stroke="#F2F2F3" stroke-width="3" opacity=".7"/></g><text x="60" y="68" text-anchor="middle" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="58" fill="#EAF7F7">IW</text><path d="M96 14 Q103 25 103 31 A7 7 0 0 1 89 31 Q89 25 96 14Z" fill="#FFC83D"/></svg><span>ISLANDS<span class="w"> WASH</span></span></a>
+    <a class="logo" href="#" aria-label="ISLANDS WASH, accueil"><img src="assets/logo-sombre.svg" alt="ISLANDS WASH"></a>
     <nav class="menu" aria-label="Menu principal">
       <a href="#prestations">Prestations</a><a href="#abonnements">Abonnements</a><a href="#pros">Professionnels</a><a href="#zones">Zones</a><a href="#faq">Questions</a>
     </nav>
@@ -453,7 +455,7 @@ footer a{color:var(--on-dark)}
 <footer>
   <div class="wrap f">
     <div>
-      <a class="logo" href="#"><span>ISLANDS<span class="w"> WASH</span></span></a>
+      <a class="logo" href="#" aria-label="ISLANDS WASH"><img src="assets/logo-sombre.svg" alt="ISLANDS WASH"></a>
       <p>Lavage et detailing automobile à domicile, en Guadeloupe.</p>
       <p id="contactLine" style="margin-top:.6rem"></p>
     </div>
