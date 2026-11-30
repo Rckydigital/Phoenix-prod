@@ -124,7 +124,8 @@ section{padding:96px 0 0}
 @media (max-width:860px){.plans{grid-template-columns:1fr;gap:16px}}
 .plan{position:relative;padding:30px 28px;display:grid;gap:.55rem;align-content:start;background:rgba(255,255,255,.06);border:1px solid rgba(234,244,244,.2);border-radius:18px}
 .plan .n{font:800 3.6rem/1 var(--display);font-stretch:75%;color:var(--sun)}
-.plan h3{font-size:1.35rem;font-stretch:85%;color:#fff}
+.plan h3{font-size:2.4rem;font-stretch:80%;color:#fff;line-height:1.05}
+@media (max-width:420px){.plan h3{font-size:2.1rem}}
 .plan .q{color:var(--on-dark-2);font-size:.95rem}
 .plan .p{font:800 1.9rem var(--display);font-stretch:80%;margin-top:.4rem;color:#fff}
 .plan .p small{font:500 .85rem var(--text);color:var(--on-dark-2)}
@@ -509,7 +510,7 @@ footer a{color:var(--on-dark)}
   var minPer=Math.min.apply(null,IW.PLANS.map(function(p){return p.price/p.n}));
   $('plans').innerHTML=IW.PLANS.map(function(p){
     var per=p.price/p.n,best=per===minPer;
-    return '<div class="plan'+(best?' best':'')+'">'+(best?'<span class="badge">Meilleur prix</span>':'')+'<div class="n">'+p.n+'</div><h3>'+p.name.replace('Abonnement ','')+'</h3><p class="q">'+p.n+' passage'+(p.n>1?'s':'')+' par mois</p>'+
+    return '<div class="plan'+(best?' best':'')+'">'+(best?'<span class="badge">Meilleur prix</span>':'')+'<h3>'+p.name.replace('Abonnement ','')+'</h3><p class="q">'+p.n+' passage'+(p.n>1?'s':'')+' par mois</p>'+
       '<div class="p">'+p.price+' € <small>par mois</small></div><p class="per">Soit '+IW.euro(Math.round(per*100)/100)+' le passage'+(best?', le meilleur prix':'')+'</p>'+
       '<button class="btn '+(best?'sun':'ghost-dark')+' sm" type="button" data-book="'+p.id+'">Choisir</button></div>';
   }).join('');
