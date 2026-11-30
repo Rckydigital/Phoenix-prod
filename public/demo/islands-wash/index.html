@@ -119,13 +119,12 @@ section{padding:96px 0 0}
 @media (max-width:420px){.svc{padding:22px 18px 18px}.svc.feat{padding:21px 17px 17px}.svc .btn{width:100%}.svc .p{margin-left:auto}}
 
 /* abonnements : bande de couleur, une formule = un cadre */
-#abonnements{background:var(--lacquer);color:var(--on-dark);margin-top:96px;padding:88px 0 80px}
-@media (max-width:640px){#abonnements{margin-top:72px;padding:64px 0 56px}}
-#abonnements .sh h2{color:#fff}
-#abonnements .sh p,#abonnements .small{color:var(--on-dark-2)}
+#abonnements{margin-top:96px}
+@media (max-width:640px){#abonnements{margin-top:72px}}
+#abonnements .small{color:var(--muted)}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media (max-width:860px){.plans{grid-template-columns:1fr;gap:16px}}
-.plan{position:relative;padding:30px 28px;display:grid;gap:.55rem;align-content:start;background:rgba(255,255,255,.06);border:1px solid rgba(234,244,244,.2);border-radius:18px}
+.plan{position:relative;padding:30px 28px;display:grid;gap:.55rem;align-content:start;background:var(--lacquer);color:var(--on-dark);border:1px solid var(--lacquer);border-radius:18px;box-shadow:0 18px 40px -24px rgba(16,43,72,.55)}
 .plan .n{font:800 3.6rem/1 var(--display);font-stretch:75%;color:var(--sun)}
 .plan h3{font-size:2.4rem;font-stretch:80%;color:#fff;line-height:1.05}
 @media (max-width:420px){.plan h3{font-size:2.1rem}}
@@ -133,7 +132,7 @@ section{padding:96px 0 0}
 .plan .p{font:800 1.9rem var(--display);font-stretch:80%;margin-top:.4rem;color:#fff}
 .plan .p small{font:500 .85rem var(--text);color:var(--on-dark-2)}
 .plan .per{font-size:.92rem;color:var(--on-dark-2)}
-.plan.best{background:rgba(255,200,61,.1);border:2px solid var(--sun);padding:29px 27px}
+.plan.best{background:var(--lacquer);border:2px solid var(--sun);padding:29px 27px}
 .plan.best .per{color:var(--sun);font-weight:600}
 .plan .badge{position:absolute;top:-12px;left:24px;font-size:.78rem;font-weight:700;color:var(--lacquer);background:var(--sun);padding:.2rem .7rem;border-radius:999px}
 .plan .btn{margin-top:.8rem;justify-self:start}
